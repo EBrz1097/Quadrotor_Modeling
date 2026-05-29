@@ -1,0 +1,24 @@
+# MATLAB autosave and backup
+*.asv
+*.m~
+*.autosave
+
+# Simulink generated files
+slprj/
+*.slxc
+*.mex*
+*.p
+*.obj
+*.o
+
+# Code generation folders
+_codegen_*/
+*.ert_rtw/
+*.grt_rtw/
+*.rtw
+*.tmf
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
