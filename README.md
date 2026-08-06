@@ -22,7 +22,7 @@ The main goals of this project were:
 ---
 
 ## Project Structure
-```text
+~~~text
 quadrotor-project/
 ├── models/
 │   └── quadrotor_simscape.slx
@@ -31,7 +31,7 @@ quadrotor-project/
 ├── docs/
 ├── .gitignore
 └── README.md
-
+~~~
 ---
 
 ## Implemented Steps
